@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+pypdf
+python-dotenv
+sentence-transformers==2.7.0
+transformers==4.41.2
+tiktoken
+numpy
+pandas
